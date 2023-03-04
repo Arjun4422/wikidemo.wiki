@@ -21,6 +21,6 @@
 
 <div>
      <a href="https://www.youtube.com/watch?v=83sgr7JTAzs"> 
-         <image="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Image_created_with_a_mobile_phone.png/800px-Image_created_with_a_mobile_phone.png">
+         <img src="https://img.youtube.com/vi/83sgr7JTAzs/0.jpg">
 </a>
 </div>
